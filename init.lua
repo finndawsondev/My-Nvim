@@ -1,3 +1,5 @@
 require("plugins")
 require("options")
-require("lualineNvim")
+require("pluginconfig")
+require("lsp")
+
