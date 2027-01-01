@@ -26,6 +26,5 @@ A fast, modern, and modular Neovim configuration built with Lua.
     │   ├── lualineNvim.lua
     │   ├── options.lua
     │   └── plugins.lua
-    
 ```
 
