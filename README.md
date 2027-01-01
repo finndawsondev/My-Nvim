@@ -2,8 +2,6 @@
 
 A fast, modern, and modular Neovim configuration built with Lua.
 
-## ✨ 
-
 
 ## 🚀 Installation
 
@@ -15,7 +13,7 @@ A fast, modern, and modular Neovim configuration built with Lua.
 
 2. **Clone this repository:**
    ```bash
-   git clone https://github.com ~/.config/nvim
+   git clone https://github.com/finndawsondev/My-Nvim.git
    ```
 
 ## 🗂️ Directory Structure
